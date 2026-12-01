@@ -1,3 +1,14 @@
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c5cfc,100:f472b6&height=180&section=header&text=MuseAi-Space-Apps&fontSize=42&fontColor=ffffff&animation=fadeIn" alt="MuseAi-Space-Apps banner" />
+# MuseAi-Space-Apps
+> Muse AI Applications — docs and a starter kit for turning Muse AI Spaces into Android, Electron, and sidebar apps.
+![Muse AI](https://img.shields.io/badge/Muse%20AI-7c5cfc?style=for-the-badge)
+![museai](https://img.shields.io/badge/museai-7c5cfc?style=flat-square)
+![FedPromptly](https://img.shields.io/badge/FedPromptly-fedpromptly.com-ff7a59?style=flat-square)
+![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
+</div>
+---
+
 # Muse AI Applications
 
 A documentation and starter-kit repository for turning Muse AI Spaces into Android WebView apps, Electron desktop shells, browser sidebars, and other web-to-app wrappers.

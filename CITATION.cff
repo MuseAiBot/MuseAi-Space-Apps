@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use MuseAi-Space-Apps, please cite it as below."
+type: software
+title: MuseAi-Space-Apps
+version: 0.1.0
+date-released: 2026-12-10
+abstract: "Muse AI Applications — docs and a starter kit for turning Muse AI Spaces into Android, Electron, and sidebar apps."
+authors:
+  - name: MuseAiBot
+    affiliation: Muse AI
+repository-code: "https://github.com/MuseAiBot/MuseAi-Space-Apps"
+url: "https://museaibot.github.io/MuseAi-Space-Apps/"
+license: MIT
+keywords:
+  - museai
+  - museaibot

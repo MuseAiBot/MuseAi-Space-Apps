@@ -1,7 +1,7 @@
 <div align="center">
 
 # MuseAi-Space-Apps
-![Space Apps hero banner](assets/hero.svg)
+
 > Muse AI Applications — docs and a starter kit for turning Muse AI Spaces into Android, Electron, and sidebar apps.
 ![Muse AI](https://img.shields.io/badge/Muse%20AI-7c5cfc?style=for-the-badge)
 ![museai](https://img.shields.io/badge/museai-7c5cfc?style=flat-square)
